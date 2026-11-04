@@ -1,6 +1,7 @@
 <?php
 namespace Exports\Job;
 
+use Exports\Entity\ExportsExport;
 use Omeka\Entity\Job;
 use Omeka\Job\Exception;
 
@@ -12,6 +13,12 @@ class ExportJob extends AbstractExportJob
     public function perform(): void
     {
         $export = $this->getExport();
+
+        // Set the job to the export entity. This must happen here so the link
+        // persists when the job is dispatched synchronously.
+        $entityManager = $this->get('Omeka\EntityManager');
+        $entityManager->find(ExportsExport::class, $export->id())->setJob($this->job);
+        $entityManager->flush();
 
         // Make the export directory.
         $this->makeDirectory('');

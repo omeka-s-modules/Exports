@@ -78,7 +78,7 @@ SQL;
     public function attachListeners(SharedEventManagerInterface $sharedEventManager)
     {
         /*
-         * Dispatch the export job and set the export name after the export is created.
+         * Dispatch the export job after the export is created.
          */
         $sharedEventManager->attach(
             ExportAdapter::class,
@@ -93,18 +93,7 @@ SQL;
                     ExportJob::class,
                     ['export_id' => $exportEntity->getId()]
                 );
-                // The export name is a union of the exporter name, the timestamp
-                // when the job was started (to ensure uniqueness and consistent
-                // file sorting), and a random string (to further ensure uniqueness).
-                $exportName = sprintf(
-                    '%s_%s_%s',
-                    $exportEntity->getExporterName(),
-                    $exportJob->getStarted()->format('U'),
-                    substr(md5(rand()), 0, 4)
-                );
-
                 $exportEntity->setJob($exportJob);
-                $exportEntity->setName($exportName);
                 $entityManager->flush();
             }
         );

@@ -54,7 +54,13 @@ class ExportAdapter extends AbstractEntityAdapter
     {
         $this->hydrateOwner($request, $entity);
         if (Request::CREATE === $request->getOperation()) {
-            $entity->setExporterName($request->getValue('o-module-exports:exporter_name'));
+            $exporterName = $request->getValue('o-module-exports:exporter_name');
+            $entity->setExporterName($exporterName);
+            // The export name is a union of the exporter name, the timestamp (to
+            // ensure uniqueness and consistent file sorting), and a random string
+            // (to further ensure uniqueness). Set it now so it exists before the
+            // export job runs.
+            $entity->setName(sprintf('%s_%s_%s', $exporterName, time(), substr(md5(rand()), 0, 4)));
         }
         if (Request::UPDATE === $request->getOperation()) {
             $entity->setModified(new DateTime('now'));
