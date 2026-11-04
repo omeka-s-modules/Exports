@@ -7,7 +7,7 @@ use Exports\Exporter\Resources;
 
 class ResourcesFactory implements FactoryInterface
 {
-    public function __invoke(ContainerInterface $services, $requestedName, array $options = null)
+    public function __invoke(ContainerInterface $services, $requestedName, ?array $options = null)
     {
         return new Resources(
             $services->get('Omeka\ApiManager'),
