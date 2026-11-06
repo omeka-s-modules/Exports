@@ -110,10 +110,16 @@ SQL;
             null,
             'Exports\Controller\Admin\Index'
         );
-        // Give all roles permission to perform search and read operations on the
-        // Export API adapter.
+        // Give all logged-in roles permission to perform search and read
+        // operations on the Export API adapter. (Admin roles are already allowed
+        // everything.)
         $acl->allow(
-            null,
+            [
+                Acl::ROLE_EDITOR,
+                Acl::ROLE_REVIEWER,
+                Acl::ROLE_AUTHOR,
+                Acl::ROLE_RESEARCHER,
+            ],
             'Exports\Api\Adapter\ExportAdapter',
             ['search', 'read']
         );
@@ -128,9 +134,14 @@ SQL;
             'Exports\Api\Adapter\ExportAdapter',
             ['create', 'update', 'delete']
         );
-        // Give all roles permission to read export entities.
+        // Give all logged-in roles permission to read export entities.
         $acl->allow(
-            null,
+            [
+                Acl::ROLE_EDITOR,
+                Acl::ROLE_REVIEWER,
+                Acl::ROLE_AUTHOR,
+                Acl::ROLE_RESEARCHER,
+            ],
             'Exports\Entity\ExportsExport',
             'read'
         );
