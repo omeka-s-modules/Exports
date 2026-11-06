@@ -40,12 +40,11 @@ class ExportJob extends AbstractExportJob
 
         // Create the export ZIP file.
         $command = sprintf(
-            '%s %s && %s --recurse-paths ../%s .',
+            '%s %s && %s --recurse-paths %s .',
             $this->get('Omeka\Cli')->getCommandPath('cd'),
-            sprintf('%s/%s', $this->getExportsDirectoryPath(), $this->getExportName()),
+            escapeshellarg($this->getExportDirectoryPath()),
             $this->get('Omeka\Cli')->getCommandPath('zip'),
-            sprintf('%s.zip', $this->getExportName()),
-            $this->getExportName()
+            escapeshellarg(sprintf('../%s.zip', $this->getExportName()))
         );
         $this->execute($command);
 
