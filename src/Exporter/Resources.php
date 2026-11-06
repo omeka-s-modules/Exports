@@ -10,6 +10,7 @@ use Omeka\Form\Element as OmekaElement;
 use Omeka\Api\Adapter\Manager as ApiAdapterManager;
 use Omeka\Api\Manager as ApiManager;
 use Omeka\Api\ResourceInterface;
+use Omeka\Job\Exception;
 use Omeka\Permissions\Acl;
 
 class Resources implements ExporterInterface
