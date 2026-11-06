@@ -1,0 +1,271 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Tomasz Sopylo <tomasz@sopylo.pl>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-05 21:50-0500\n"
+"PO-Revision-Date: 2025-09-25 17:58+0000\n"
+"Last-Translator: Tomasz Sopylo <tomasz@sopylo.pl>, 2026\n"
+"Language-Team: Polish (https://app.transifex.com/omeka/teams/14184/pl/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pl\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+
+#: src/Controller/Admin/IndexController.php:95
+msgid "Exporting. This may take a while."
+msgstr "Eksportowanie. To może zająć chwilę."
+
+#: src/Controller/Admin/IndexController.php:97
+#: src/Controller/Admin/IndexController.php:147
+msgid "See this job for progress."
+msgstr "Zobacz tę pracę, aby śledzić postępy."
+
+#: src/Controller/Admin/IndexController.php:145
+msgid ""
+"Successfully deleted the export resource. Deleting export artifacts from the"
+" server."
+msgstr ""
+"Pomyślnie usunięto zasób eksportu. Usuwanie artefaktów eksportu z serwera."
+
+#: src/Controller/Admin/IndexController.php:151
+msgid ""
+"Successfully deleted the export resource. Could not delete export artifacts "
+"from the server."
+msgstr ""
+"Pomyślnie usunięto zasób eksportu. Nie można usunąć artefaktów eksportu z "
+"serwera."
+
+#: view/exports/admin/index/browse.phtml:13
+#: view/exports/admin/index/export.phtml:8
+#: view/exports/admin/index/set-exporter.phtml:4
+msgid "Exports"
+msgstr "Eksporty"
+
+#: view/exports/admin/index/browse.phtml:17
+#: view/exports/admin/index/export.phtml:8
+msgid "Create an export"
+msgstr "Utwórz eksport"
+
+#: view/exports/admin/index/browse.phtml:25
+msgid "Date created"
+msgstr "Data utworzenia"
+
+#: view/exports/admin/index/browse.phtml:33
+#: view/exports/admin/index/browse.phtml:45
+#: view/exports/admin/index/show-details.phtml:10
+msgid "Exporter"
+msgstr "Eksporter"
+
+#: view/exports/admin/index/browse.phtml:71
+#: view/exports/admin/index/show-details.phtml:49
+msgid "Download"
+msgstr "Pobierz"
+
+#: view/exports/admin/index/browse.phtml:77
+msgid "Re-export"
+msgstr "Reeksport"
+
+#: view/exports/admin/index/browse.phtml:126
+#, php-format
+msgid "No exports found. %s"
+msgstr "Nie znaleziono eksportów. %s"
+
+#: view/exports/admin/index/browse.phtml:127
+msgid "Create a new export."
+msgstr "Utwórz nowy eksport."
+
+#: view/exports/admin/index/export.phtml:14
+msgid "Begin export"
+msgstr "Rozpocznij eksport"
+
+#: view/exports/admin/index/set-exporter.phtml:4
+msgid "Create export"
+msgstr "Utwórz eksport"
+
+#: view/exports/admin/index/set-exporter.phtml:14
+msgid "What would you like to export?"
+msgstr "Co chciałbyś wyeksportować?"
+
+#: view/exports/admin/index/show-details.phtml:15
+msgid "Export job"
+msgstr "Zadanie eksportu"
+
+#: view/exports/admin/index/show-details.phtml:20
+#, php-format
+msgid "Status: %s [%s]"
+msgstr "Status: %s [%s]"
+
+#: view/exports/admin/index/show-details.phtml:24
+msgid "no log"
+msgstr "brak logów"
+
+#: view/exports/admin/index/show-details.phtml:30
+#, php-format
+msgid "Started: %s"
+msgstr "Rozpoczęto: %s"
+
+#: view/exports/admin/index/show-details.phtml:31
+#, php-format
+msgid "Ended: %s"
+msgstr "Zakończono: %s"
+
+#: view/exports/admin/index/show-details.phtml:55
+msgid "Data"
+msgstr "Data"
+
+#: src/Api/Adapter/ExportAdapter.php:41
+msgid "Cannot update an export"
+msgstr ""
+
+#: src/Api/Adapter/ExportAdapter.php:47
+msgid "exporter name must be a string"
+msgstr "nazwa eksportera musi być ciągiem znaków"
+
+#: src/Api/Adapter/ExportAdapter.php:51
+msgid "export_data must be an array"
+msgstr "export_data musi być tablicą"
+
+#: src/Api/Adapter/ExportAdapter.php:78
+msgid "An export must have an export name"
+msgstr "Eksport musi mieć nazwę eksportu"
+
+#: src/Api/Adapter/ExportAdapter.php:81
+msgid "An export must have a label"
+msgstr "Eksport musi mieć etykietę"
+
+#: src/Controller/Admin/IndexController.php:43
+msgid "Configure your export below."
+msgstr "Skonfiguruj swój eksport poniżej."
+
+#: src/Controller/Admin/IndexController.php:122
+msgid "export"
+msgstr "eksportuj"
+
+#: src/Form/ModuleConfigForm.php:17
+msgid "Exports directory path"
+msgstr "Ścieżka katalogu eksportu"
+
+#: src/Form/ModuleConfigForm.php:18
+msgid ""
+"Enter the path to the temporary directory where your exports will be built. "
+"The path must exist and be writable by the web server."
+msgstr ""
+"Wprowadź ścieżkę do tymczasowego katalogu, w którym będą tworzone Twoje "
+"eksporty. Ścieżka musi istnieć i być zapisywalna przez serwer WWW."
+
+#: src/Form/ModuleConfigForm.php:37
+msgid ""
+"Invalid exports directory path. The path must exist and be writable by the "
+"web server."
+msgstr ""
+"Nieprawidłowa ścieżka katalogu eksportu. Ścieżka musi istnieć i być "
+"zapisywalna przez serwer WWW."
+
+#: src/Exporter/Resources.php:45
+msgid ""
+"Export a file containing data about selected resources (CSV or JSON-LD)."
+msgstr ""
+"Eksportuj plik zawierający dane o wybranych zasobach (CSV lub JSON-LD)."
+
+#: src/Exporter/Resources.php:58
+msgid "Primary types"
+msgstr "Typy podstawowe"
+
+#: src/Exporter/Resources.php:66
+msgid "Other types"
+msgstr "Inne typy"
+
+#: src/Exporter/Resources.php:99
+msgid "Select the type of resource to export."
+msgstr "Wybierz typ zasobu do eksportu."
+
+#: src/Exporter/Resources.php:100
+msgid "Select a resource type"
+msgstr "Wybierz typ zasobu"
+
+#: src/Exporter/Resources.php:112
+msgid "Resource query"
+msgstr "Zapytanie zasobów"
+
+#: src/Exporter/Resources.php:113
+msgid ""
+"Enter the query used to filter the resources to be exported. If no query is "
+"entered, all available resources will be exported."
+msgstr ""
+"Wprowadź zapytanie używane do filtrowania zasobów do wyeksportowania. Jeśli "
+"nie wprowadzisz zapytania, wszystkie dostępne zasoby zostaną wyeksportowane."
+
+#: src/Exporter/Resources.php:124
+msgid "Item query"
+msgstr "Zapytanie o przedmiot"
+
+#: src/Exporter/Resources.php:125
+msgid ""
+"Configure the query used to filter the items to be exported. If no query is "
+"entered, all available items will be exported."
+msgstr ""
+"Skonfiguruj zapytanie używane do filtrowania elementów do wyeksportowania. "
+"Jeśli nie wprowadzono zapytania, wszystkie dostępne elementy zostaną "
+"wyeksportowane."
+
+#: src/Exporter/Resources.php:137
+msgid "Item set query"
+msgstr "Zapytanie zestawu elementów"
+
+#: src/Exporter/Resources.php:138
+msgid ""
+"Configure the query used to filter the item sets to be exported. If no query"
+" is entered, all available item sets will be exported."
+msgstr ""
+"Skonfiguruj zapytanie używane do filtrowania zestawów przedmiotów do "
+"eksportu. Jeśli nie wprowadzono zapytania, wszystkie dostępne zestawy "
+"przedmiotów zostaną wyeksportowane."
+
+#: src/Exporter/Resources.php:150
+msgid "Media query"
+msgstr "Media query"
+
+#: src/Exporter/Resources.php:151
+msgid ""
+"Configure the query used to filter the media to be exported. If no query is "
+"entered, all available media will be exported."
+msgstr ""
+"Skonfiguruj zapytanie używane do filtrowania mediów do eksportu. Jeśli nie "
+"wprowadzone zostanie żadne zapytanie, wszystkie dostępne media zostaną "
+"wyeksportowane."
+
+#: src/Exporter/Resources.php:164
+msgid "Select the format of the export file."
+msgstr "Wybierz format pliku eksportu."
+
+#: src/Exporter/Resources.php:165
+msgid "Select a format"
+msgstr "Wybierz format"
+
+#: src/Exporter/Resources.php:180
+msgid "Reference by"
+msgstr "Odniesienie przez"
+
+#: src/Exporter/Resources.php:181
+msgid "Select whether to reference internal resources by URL or by ID."
+msgstr ""
+"Wybierz, czy chcesz odwoływać się do zasobów wewnętrznych za pomocą URL, czy"
+" za pomocą ID."
+
+#: src/Exporter/Resources.php:196
+msgid "Multivalue separator"
+msgstr "Separator wielowartościowy"
+
+#: src/Exporter/Resources.php:197
+msgid "Enter the character to separate multiple values in a cell."
+msgstr "Wprowadź znak do oddzielania wielu wartości w komórce."

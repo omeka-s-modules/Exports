@@ -1,0 +1,250 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Rivo Zängov <eraser@eraser.ee>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-05 21:50-0500\n"
+"PO-Revision-Date: 2025-09-25 17:58+0000\n"
+"Last-Translator: Rivo Zängov <eraser@eraser.ee>, 2026\n"
+"Language-Team: Estonian (https://app.transifex.com/omeka/teams/14184/et/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: et\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/Controller/Admin/IndexController.php:95
+msgid "Exporting. This may take a while."
+msgstr ""
+
+#: src/Controller/Admin/IndexController.php:97
+#: src/Controller/Admin/IndexController.php:147
+msgid "See this job for progress."
+msgstr ""
+
+#: src/Controller/Admin/IndexController.php:145
+msgid ""
+"Successfully deleted the export resource. Deleting export artifacts from the"
+" server."
+msgstr ""
+
+#: src/Controller/Admin/IndexController.php:151
+msgid ""
+"Successfully deleted the export resource. Could not delete export artifacts "
+"from the server."
+msgstr ""
+
+#: view/exports/admin/index/browse.phtml:13
+#: view/exports/admin/index/export.phtml:8
+#: view/exports/admin/index/set-exporter.phtml:4
+msgid "Exports"
+msgstr "Eksportimised"
+
+#: view/exports/admin/index/browse.phtml:17
+#: view/exports/admin/index/export.phtml:8
+msgid "Create an export"
+msgstr "Loo eksport"
+
+#: view/exports/admin/index/browse.phtml:25
+msgid "Date created"
+msgstr "Loomise kuupäev"
+
+#: view/exports/admin/index/browse.phtml:33
+#: view/exports/admin/index/browse.phtml:45
+#: view/exports/admin/index/show-details.phtml:10
+msgid "Exporter"
+msgstr "Eksportija"
+
+#: view/exports/admin/index/browse.phtml:71
+#: view/exports/admin/index/show-details.phtml:49
+msgid "Download"
+msgstr "Laadi alla"
+
+#: view/exports/admin/index/browse.phtml:77
+msgid "Re-export"
+msgstr "Ekspordi uuesti"
+
+#: view/exports/admin/index/browse.phtml:126
+#, php-format
+msgid "No exports found. %s"
+msgstr ""
+
+#: view/exports/admin/index/browse.phtml:127
+msgid "Create a new export."
+msgstr "Loo uus eksport."
+
+#: view/exports/admin/index/export.phtml:14
+msgid "Begin export"
+msgstr "Alusta eksportimist"
+
+#: view/exports/admin/index/set-exporter.phtml:4
+msgid "Create export"
+msgstr "Loo eksportimine"
+
+#: view/exports/admin/index/set-exporter.phtml:14
+msgid "What would you like to export?"
+msgstr ""
+
+#: view/exports/admin/index/show-details.phtml:15
+msgid "Export job"
+msgstr "Eksportimise töö"
+
+#: view/exports/admin/index/show-details.phtml:20
+#, php-format
+msgid "Status: %s [%s]"
+msgstr ""
+
+#: view/exports/admin/index/show-details.phtml:24
+msgid "no log"
+msgstr "logi pole"
+
+#: view/exports/admin/index/show-details.phtml:30
+#, php-format
+msgid "Started: %s"
+msgstr "Alustatud: %s"
+
+#: view/exports/admin/index/show-details.phtml:31
+#, php-format
+msgid "Ended: %s"
+msgstr "Lõpetatud: %s"
+
+#: view/exports/admin/index/show-details.phtml:55
+msgid "Data"
+msgstr "Andmed"
+
+#: src/Api/Adapter/ExportAdapter.php:41
+msgid "Cannot update an export"
+msgstr ""
+
+#: src/Api/Adapter/ExportAdapter.php:47
+msgid "exporter name must be a string"
+msgstr ""
+
+#: src/Api/Adapter/ExportAdapter.php:51
+msgid "export_data must be an array"
+msgstr ""
+
+#: src/Api/Adapter/ExportAdapter.php:78
+msgid "An export must have an export name"
+msgstr ""
+
+#: src/Api/Adapter/ExportAdapter.php:81
+msgid "An export must have a label"
+msgstr "Eksportimisel peab olema silt"
+
+#: src/Controller/Admin/IndexController.php:43
+msgid "Configure your export below."
+msgstr "Seadista oma eksportimist allpool."
+
+#: src/Controller/Admin/IndexController.php:122
+msgid "export"
+msgstr "ekspordi"
+
+#: src/Form/ModuleConfigForm.php:17
+msgid "Exports directory path"
+msgstr ""
+
+#: src/Form/ModuleConfigForm.php:18
+msgid ""
+"Enter the path to the temporary directory where your exports will be built. "
+"The path must exist and be writable by the web server."
+msgstr ""
+
+#: src/Form/ModuleConfigForm.php:37
+msgid ""
+"Invalid exports directory path. The path must exist and be writable by the "
+"web server."
+msgstr ""
+
+#: src/Exporter/Resources.php:45
+msgid ""
+"Export a file containing data about selected resources (CSV or JSON-LD)."
+msgstr ""
+
+#: src/Exporter/Resources.php:58
+msgid "Primary types"
+msgstr "Peamised liigid"
+
+#: src/Exporter/Resources.php:66
+msgid "Other types"
+msgstr "Muud liigid"
+
+#: src/Exporter/Resources.php:99
+msgid "Select the type of resource to export."
+msgstr ""
+
+#: src/Exporter/Resources.php:100
+msgid "Select a resource type"
+msgstr "Vali ressursi liik"
+
+#: src/Exporter/Resources.php:112
+msgid "Resource query"
+msgstr "Ressursi päring"
+
+#: src/Exporter/Resources.php:113
+msgid ""
+"Enter the query used to filter the resources to be exported. If no query is "
+"entered, all available resources will be exported."
+msgstr ""
+
+#: src/Exporter/Resources.php:124
+msgid "Item query"
+msgstr "Kirje päring"
+
+#: src/Exporter/Resources.php:125
+msgid ""
+"Configure the query used to filter the items to be exported. If no query is "
+"entered, all available items will be exported."
+msgstr ""
+
+#: src/Exporter/Resources.php:137
+msgid "Item set query"
+msgstr ""
+
+#: src/Exporter/Resources.php:138
+msgid ""
+"Configure the query used to filter the item sets to be exported. If no query"
+" is entered, all available item sets will be exported."
+msgstr ""
+
+#: src/Exporter/Resources.php:150
+msgid "Media query"
+msgstr ""
+
+#: src/Exporter/Resources.php:151
+msgid ""
+"Configure the query used to filter the media to be exported. If no query is "
+"entered, all available media will be exported."
+msgstr ""
+
+#: src/Exporter/Resources.php:164
+msgid "Select the format of the export file."
+msgstr ""
+
+#: src/Exporter/Resources.php:165
+msgid "Select a format"
+msgstr "Vali vorming"
+
+#: src/Exporter/Resources.php:180
+msgid "Reference by"
+msgstr ""
+
+#: src/Exporter/Resources.php:181
+msgid "Select whether to reference internal resources by URL or by ID."
+msgstr ""
+
+#: src/Exporter/Resources.php:196
+msgid "Multivalue separator"
+msgstr ""
+
+#: src/Exporter/Resources.php:197
+msgid "Enter the character to separate multiple values in a cell."
+msgstr ""

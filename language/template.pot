@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-05 16:21-0500\n"
+"POT-Creation-Date: 2026-11-05 21:50-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -116,19 +116,23 @@ msgstr ""
 msgid "Data"
 msgstr ""
 
-#: src/Api/Adapter/ExportAdapter.php:45
+#: src/Api/Adapter/ExportAdapter.php:41
+msgid "Cannot update an export"
+msgstr ""
+
+#: src/Api/Adapter/ExportAdapter.php:47
 msgid "exporter name must be a string"
 msgstr ""
 
-#: src/Api/Adapter/ExportAdapter.php:49
+#: src/Api/Adapter/ExportAdapter.php:51
 msgid "export_data must be an array"
 msgstr ""
 
-#: src/Api/Adapter/ExportAdapter.php:73
+#: src/Api/Adapter/ExportAdapter.php:78
 msgid "An export must have an export name"
 msgstr ""
 
-#: src/Api/Adapter/ExportAdapter.php:76
+#: src/Api/Adapter/ExportAdapter.php:81
 msgid "An export must have a label"
 msgstr ""
 
@@ -156,87 +160,87 @@ msgid ""
 "web server."
 msgstr ""
 
-#: src/Exporter/Resources.php:44
+#: src/Exporter/Resources.php:45
 msgid ""
 "Export a file containing data about selected resources (CSV or JSON-LD)."
 msgstr ""
 
-#: src/Exporter/Resources.php:57
+#: src/Exporter/Resources.php:58
 msgid "Primary types"
 msgstr ""
 
-#: src/Exporter/Resources.php:65
+#: src/Exporter/Resources.php:66
 msgid "Other types"
 msgstr ""
 
-#: src/Exporter/Resources.php:98
+#: src/Exporter/Resources.php:99
 msgid "Select the type of resource to export."
 msgstr ""
 
-#: src/Exporter/Resources.php:99
+#: src/Exporter/Resources.php:100
 msgid "Select a resource type"
 msgstr ""
 
-#: src/Exporter/Resources.php:111
+#: src/Exporter/Resources.php:112
 msgid "Resource query"
 msgstr ""
 
-#: src/Exporter/Resources.php:112
+#: src/Exporter/Resources.php:113
 msgid ""
 "Enter the query used to filter the resources to be exported. If no query is "
 "entered, all available resources will be exported."
 msgstr ""
 
-#: src/Exporter/Resources.php:123
+#: src/Exporter/Resources.php:124
 msgid "Item query"
 msgstr ""
 
-#: src/Exporter/Resources.php:124
+#: src/Exporter/Resources.php:125
 msgid ""
 "Configure the query used to filter the items to be exported. If no query is "
 "entered, all available items will be exported."
 msgstr ""
 
-#: src/Exporter/Resources.php:136
+#: src/Exporter/Resources.php:137
 msgid "Item set query"
 msgstr ""
 
-#: src/Exporter/Resources.php:137
+#: src/Exporter/Resources.php:138
 msgid ""
 "Configure the query used to filter the item sets to be exported. If no query "
 "is entered, all available item sets will be exported."
 msgstr ""
 
-#: src/Exporter/Resources.php:149
+#: src/Exporter/Resources.php:150
 msgid "Media query"
 msgstr ""
 
-#: src/Exporter/Resources.php:150
+#: src/Exporter/Resources.php:151
 msgid ""
 "Configure the query used to filter the media to be exported. If no query is "
 "entered, all available media will be exported."
 msgstr ""
 
-#: src/Exporter/Resources.php:163
+#: src/Exporter/Resources.php:164
 msgid "Select the format of the export file."
 msgstr ""
 
-#: src/Exporter/Resources.php:164
+#: src/Exporter/Resources.php:165
 msgid "Select a format"
 msgstr ""
 
-#: src/Exporter/Resources.php:179
+#: src/Exporter/Resources.php:180
 msgid "Reference by"
 msgstr ""
 
-#: src/Exporter/Resources.php:180
+#: src/Exporter/Resources.php:181
 msgid "Select whether to reference internal resources by URL or by ID."
 msgstr ""
 
-#: src/Exporter/Resources.php:195
+#: src/Exporter/Resources.php:196
 msgid "Multivalue separator"
 msgstr ""
 
-#: src/Exporter/Resources.php:196
+#: src/Exporter/Resources.php:197
 msgid "Enter the character to separate multiple values in a cell."
 msgstr ""

@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Giorgio Comai <g@giorgiocomai.eu>, 2025
+# Giorgio Comai <g@giorgiocomai.eu>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-05 16:21-0500\n"
+"POT-Creation-Date: 2026-11-05 21:50-0500\n"
 "PO-Revision-Date: 2025-09-25 17:58+0000\n"
-"Last-Translator: Giorgio Comai <g@giorgiocomai.eu>, 2025\n"
+"Last-Translator: Giorgio Comai <g@giorgiocomai.eu>, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/omeka/teams/14184/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -124,19 +124,23 @@ msgstr "Completato: %s"
 msgid "Data"
 msgstr "Dati"
 
-#: src/Api/Adapter/ExportAdapter.php:45
+#: src/Api/Adapter/ExportAdapter.php:41
+msgid "Cannot update an export"
+msgstr ""
+
+#: src/Api/Adapter/ExportAdapter.php:47
 msgid "exporter name must be a string"
 msgstr "esportatore deve essere una stringa di testo"
 
-#: src/Api/Adapter/ExportAdapter.php:49
+#: src/Api/Adapter/ExportAdapter.php:51
 msgid "export_data must be an array"
 msgstr "export_data deve essere un array"
 
-#: src/Api/Adapter/ExportAdapter.php:73
+#: src/Api/Adapter/ExportAdapter.php:78
 msgid "An export must have an export name"
 msgstr "Un'esportazione deve avere un nome di esportazione"
 
-#: src/Api/Adapter/ExportAdapter.php:76
+#: src/Api/Adapter/ExportAdapter.php:81
 msgid "An export must have a label"
 msgstr "Un'esportazione deve avere un'etichetta"
 
@@ -157,6 +161,9 @@ msgid ""
 "Enter the path to the temporary directory where your exports will be built. "
 "The path must exist and be writable by the web server."
 msgstr ""
+"Inserisci il percorso per la cartella temporanea dove le tue esportazioni "
+"saranno preparate. Il percorso deve essere già esistente e il web server "
+"deve poterci scrivere."
 
 #: src/Form/ModuleConfigForm.php:37
 msgid ""
@@ -166,34 +173,34 @@ msgstr ""
 "Percorso della cartella per le esportazioni non valido. Il percorso deve "
 "essere già esistente e il web server deve poterci scrivere."
 
-#: src/Exporter/Resources.php:44
+#: src/Exporter/Resources.php:45
 msgid ""
 "Export a file containing data about selected resources (CSV or JSON-LD)."
 msgstr ""
 "Esporta un file contenente dati riguardo alle risorse selezionate (CSV o "
 "JSON-LD)"
 
-#: src/Exporter/Resources.php:57
+#: src/Exporter/Resources.php:58
 msgid "Primary types"
 msgstr "Tipi primari"
 
-#: src/Exporter/Resources.php:65
+#: src/Exporter/Resources.php:66
 msgid "Other types"
 msgstr "Altri tipi"
 
-#: src/Exporter/Resources.php:98
+#: src/Exporter/Resources.php:99
 msgid "Select the type of resource to export."
 msgstr "Seleziona il tipo di risorsa da esportare"
 
-#: src/Exporter/Resources.php:99
+#: src/Exporter/Resources.php:100
 msgid "Select a resource type"
 msgstr "Seleziona un tipo di risorsa"
 
-#: src/Exporter/Resources.php:111
+#: src/Exporter/Resources.php:112
 msgid "Resource query"
 msgstr "Query per risorse"
 
-#: src/Exporter/Resources.php:112
+#: src/Exporter/Resources.php:113
 msgid ""
 "Enter the query used to filter the resources to be exported. If no query is "
 "entered, all available resources will be exported."
@@ -201,11 +208,11 @@ msgstr ""
 "Inserisci la query per filtrare le risorse da esportare. Se non si inserisce"
 " nessuna query, tutte le risorse disponibili saranno esportate."
 
-#: src/Exporter/Resources.php:123
+#: src/Exporter/Resources.php:124
 msgid "Item query"
 msgstr "Query sui contenuti"
 
-#: src/Exporter/Resources.php:124
+#: src/Exporter/Resources.php:125
 msgid ""
 "Configure the query used to filter the items to be exported. If no query is "
 "entered, all available items will be exported."
@@ -213,11 +220,11 @@ msgstr ""
 "Configura la query per filtrare i contenuti da esportare. Se non si "
 "inserisce nessuna query, tutti i contenuti disponibili saranno esportati."
 
-#: src/Exporter/Resources.php:136
+#: src/Exporter/Resources.php:137
 msgid "Item set query"
 msgstr "Query per collezioni"
 
-#: src/Exporter/Resources.php:137
+#: src/Exporter/Resources.php:138
 msgid ""
 "Configure the query used to filter the item sets to be exported. If no query"
 " is entered, all available item sets will be exported."
@@ -225,11 +232,11 @@ msgstr ""
 "Configura la query per filtrare le collezioni da esportare. Se non si "
 "inserisce nessuna query, tutte le collezioni disponibili saranno esportate."
 
-#: src/Exporter/Resources.php:149
+#: src/Exporter/Resources.php:150
 msgid "Media query"
 msgstr "Query per media"
 
-#: src/Exporter/Resources.php:150
+#: src/Exporter/Resources.php:151
 msgid ""
 "Configure the query used to filter the media to be exported. If no query is "
 "entered, all available media will be exported."
@@ -237,27 +244,27 @@ msgstr ""
 "Configura la query per filtrare i media da esportare. Se non si inserisce "
 "nessuna query, tutti i media disponibili saranno esportati."
 
-#: src/Exporter/Resources.php:163
+#: src/Exporter/Resources.php:164
 msgid "Select the format of the export file."
 msgstr "Seleziona il formato per l'esportazione di file."
 
-#: src/Exporter/Resources.php:164
+#: src/Exporter/Resources.php:165
 msgid "Select a format"
 msgstr "Seleziona un formato"
 
-#: src/Exporter/Resources.php:179
-msgid "Reference by"
-msgstr ""
-
 #: src/Exporter/Resources.php:180
-msgid "Select whether to reference internal resources by URL or by ID."
-msgstr ""
+msgid "Reference by"
+msgstr "Fai riferimento con"
 
-#: src/Exporter/Resources.php:195
+#: src/Exporter/Resources.php:181
+msgid "Select whether to reference internal resources by URL or by ID."
+msgstr "Scegli se fare riferimento a risorse interne con URL o con ID."
+
+#: src/Exporter/Resources.php:196
 msgid "Multivalue separator"
 msgstr "Separatore per valori multipli"
 
-#: src/Exporter/Resources.php:196
+#: src/Exporter/Resources.php:197
 msgid "Enter the character to separate multiple values in a cell."
 msgstr ""
 "Inserisci il carattere utilizzato per separare valori multipli in una cella."
