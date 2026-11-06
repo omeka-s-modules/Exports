@@ -1,7 +1,6 @@
 <?php
 namespace Exports\Api\Adapter;
 
-use DateTime;
 use Doctrine\ORM\QueryBuilder;
 use Omeka\Api\Adapter\AbstractEntityAdapter;
 use Omeka\Api\Request;
@@ -38,6 +37,9 @@ class ExportAdapter extends AbstractEntityAdapter
 
     public function validateRequest(Request $request, ErrorStore $errorStore)
     {
+        if (Request::UPDATE === $request->getOperation()) {
+            $errorStore->addError('o-module-exports', 'Cannot update an export'); // @translate
+        }
         $data = $request->getContent();
         if (Request::CREATE === $request->getOperation()) {
             // This value is unalterable after creation.
@@ -61,9 +63,6 @@ class ExportAdapter extends AbstractEntityAdapter
             // (to further ensure uniqueness). Set it now so it exists before the
             // export job runs.
             $entity->setName(sprintf('%s_%s_%s', $exporterName, time(), substr(md5(rand()), 0, 4)));
-        }
-        if (Request::UPDATE === $request->getOperation()) {
-            $entity->setModified(new DateTime('now'));
         }
         if ($this->shouldHydrate($request, 'o:label')) {
             $entity->setLabel($request->getValue('o:label'));

@@ -123,8 +123,8 @@ SQL;
             'Exports\Api\Adapter\ExportAdapter',
             ['search', 'read']
         );
-        // Give all but the researcher role permission to perform create, update,
-        // and delete operations on the Export API adapter.
+        // Give all but the researcher role permission to perform create and
+        // delete operations on the Export API adapter.
         $acl->allow(
             [
                 Acl::ROLE_EDITOR,
@@ -132,7 +132,7 @@ SQL;
                 Acl::ROLE_AUTHOR,
             ],
             'Exports\Api\Adapter\ExportAdapter',
-            ['create', 'update', 'delete']
+            ['create', 'delete']
         );
         // Give all logged-in roles permission to read export entities.
         $acl->allow(
