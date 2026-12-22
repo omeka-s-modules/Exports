@@ -35,18 +35,18 @@ ALTER TABLE exports_export ADD CONSTRAINT FK_85ABAB067E3C61F9 FOREIGN KEY (owner
 ALTER TABLE exports_export ADD CONSTRAINT FK_85ABAB06BE04EA9 FOREIGN KEY (job_id) REFERENCES job (id) ON DELETE SET NULL;
 SQL;
         $conn = $services->get('Omeka\Connection');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=0;');
-        $conn->exec($sql);
-        $conn->exec('SET FOREIGN_KEY_CHECKS=1;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=0;');
+        $conn->executeStatement($sql);
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=1;');
 
     }
 
     public function uninstall(ServiceLocatorInterface $services)
     {
         $conn = $services->get('Omeka\Connection');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=0;');
-        $conn->exec('DROP TABLE IF EXISTS exports_export;');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=1;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=0;');
+        $conn->executeStatement('DROP TABLE IF EXISTS exports_export;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=1;');
     }
 
     public function getConfigForm(PhpRenderer $view)
