@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-05 21:50-0500\n"
+"POT-Creation-Date: 2026-12-22 12:02-0500\n"
 "PO-Revision-Date: 2025-09-25 17:58+0000\n"
 "Last-Translator: Ik Jij, 2026\n"
 "Language-Team: Dutch (Netherlands) (https://app.transifex.com/omeka/teams/14184/nl_NL/)\n"
@@ -120,23 +120,27 @@ msgstr "Geëindigd: %s"
 msgid "Data"
 msgstr ""
 
-#: src/Api/Adapter/ExportAdapter.php:41
+#: src/Api/Adapter/ExportAdapter.php:52
 msgid "Cannot update an export"
 msgstr ""
 
-#: src/Api/Adapter/ExportAdapter.php:47
+#: src/Api/Adapter/ExportAdapter.php:58
 msgid "exporter name must be a string"
 msgstr ""
 
-#: src/Api/Adapter/ExportAdapter.php:51
+#: src/Api/Adapter/ExportAdapter.php:64
+msgid "exporter name must be a registered exporter"
+msgstr ""
+
+#: src/Api/Adapter/ExportAdapter.php:69
 msgid "export_data must be an array"
 msgstr ""
 
-#: src/Api/Adapter/ExportAdapter.php:78
+#: src/Api/Adapter/ExportAdapter.php:97
 msgid "An export must have an export name"
 msgstr ""
 
-#: src/Api/Adapter/ExportAdapter.php:81
+#: src/Api/Adapter/ExportAdapter.php:100
 msgid "An export must have a label"
 msgstr ""
 
