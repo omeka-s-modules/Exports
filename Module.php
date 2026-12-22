@@ -134,7 +134,10 @@ SQL;
             'Exports\Api\Adapter\ExportAdapter',
             ['create', 'delete']
         );
-        // Give all logged-in roles permission to read export entities.
+        // Give all logged-in roles permission to read export entities they own.
+        // An export holds what its owner could see, private resources included,
+        // so it is not shared with other users. (Admin roles are already allowed
+        // everything.)
         $acl->allow(
             [
                 Acl::ROLE_EDITOR,
@@ -143,7 +146,8 @@ SQL;
                 Acl::ROLE_RESEARCHER,
             ],
             'Exports\Entity\ExportsExport',
-            'read'
+            'read',
+            new OwnsEntityAssertion
         );
         // Give all roles permission to delete export entities they own.
         $acl->allow(

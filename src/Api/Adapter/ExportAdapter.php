@@ -33,6 +33,17 @@ class ExportAdapter extends AbstractEntityAdapter
 
     public function buildQuery(QueryBuilder $qb, array $query)
     {
+        // Users who may not view all exports get only the ones they own. This
+        // matches the permission to read an export entity (see Module.php).
+        $services = $this->getServiceLocator();
+        $acl = $services->get('Omeka\Acl');
+        if (!$acl->userIsAllowed(ExportsExport::class, 'view-all')) {
+            $identity = $services->get('Omeka\AuthenticationService')->getIdentity();
+            $qb->andWhere($qb->expr()->eq(
+                'omeka_root.owner',
+                $this->createNamedParameter($qb, $identity)
+            ));
+        }
     }
 
     public function validateRequest(Request $request, ErrorStore $errorStore)
@@ -45,6 +56,13 @@ class ExportAdapter extends AbstractEntityAdapter
             // This value is unalterable after creation.
             if (!isset($data['o-module-exports:exporter_name']) || !is_string($data['o-module-exports:exporter_name'])) {
                 $errorStore->addError('o-module-exports:exporter_name', 'exporter name must be a string'); // @translate
+            } else {
+                // The name becomes part of the export's file name, so accept
+                // only the name of a registered exporter.
+                $exporterNames = $this->getServiceLocator()->get('Exports\ExporterManager')->getRegisteredNames();
+                if (!in_array($data['o-module-exports:exporter_name'], $exporterNames, true)) {
+                    $errorStore->addError('o-module-exports:exporter_name', 'exporter name must be a registered exporter'); // @translate
+                }
             }
         }
         if (isset($data['o-module-exports:export_data']) && !is_array($data['o-module-exports:export_data'])) {
@@ -60,9 +78,10 @@ class ExportAdapter extends AbstractEntityAdapter
             $entity->setExporterName($exporterName);
             // The export name is a union of the exporter name, the timestamp (to
             // ensure uniqueness and consistent file sorting), and a random string
-            // (to further ensure uniqueness). Set it now so it exists before the
-            // export job runs.
-            $entity->setName(sprintf('%s_%s_%s', $exporterName, time(), substr(md5(rand()), 0, 4)));
+            // (to further ensure uniqueness). The random string is long because
+            // the name is also the export's download URL, which must not be
+            // guessable. Set it now so it exists before the export job runs.
+            $entity->setName(sprintf('%s_%s_%s', $exporterName, time(), bin2hex(random_bytes(16))));
         }
         if ($this->shouldHydrate($request, 'o:label')) {
             $entity->setLabel($request->getValue('o:label'));
